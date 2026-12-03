@@ -1,0 +1,11 @@
+pandas
+openpyxl
+lxml
+requests
+python-dotenv
+selenium
+pyautogui
+opencv-python
+pytesseract
+Pillow
+Send2Trash
